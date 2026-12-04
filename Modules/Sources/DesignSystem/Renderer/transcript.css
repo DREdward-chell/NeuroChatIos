@@ -1,0 +1,13 @@
+:root {color-scheme:light dark; --ink:CanvasText; --bubble:ButtonFace; --action:LinkText}
+* {box-sizing:border-box}
+body {font:-apple-system-body; line-height:1.45; color:var(--ink); margin:0; background:transparent; overflow-wrap:anywhere}
+main {display:flex; flex-direction:column; gap:18px; padding:8px 0}
+article {min-width:0; max-width:90%; align-self:flex-start}
+article.user {align-self:flex-end; max-width:82%; background:var(--bubble); border-radius:18px 18px 6px 18px; padding:8px 14px}
+article > :first-child {margin-top:0} article > :last-child {margin-bottom:0}
+a {color:var(--action)} p {margin:.55em 0} ul,ol {padding-left:1.35em}
+pre,section,table,.katex-display {max-width:100%; overflow-x:auto}
+section {padding:3px 0} .katex-display {margin:.4em 0; overflow-y:hidden}
+pre {padding:8px; background:rgba(127,127,127,.13); border-radius:8px}
+blockquote {margin:.6em 0; padding-left:.75em; border-left:2px solid currentColor}
+table {display:block; border-collapse:collapse} th,td {border:1px solid currentColor; padding:.3em}

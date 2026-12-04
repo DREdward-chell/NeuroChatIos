@@ -1,0 +1,5 @@
+App/LocalCredentials.plist
+DerivedData/
+.build/
+xcuserdata/
+*.xcuserstate
